@@ -1,0 +1,30 @@
+﻿================ EXERCICE 1 : GESTION DE STOCK ================
+Commande : 1     Date : 14 Mars 2013
+Liste des produits :
+R�f�rence    Prix       Quantit�  
+ES12         120 DH     7         
+ZR85         100 DH     14        
+EE85         200 DH     5         
+Produits avec prix > 100 DH (NamedQuery) : [ES12, EE85]
+Produits command�s entre 01/03/2013 et 31/03/2013 : [ES12, ZR85, EE85]
+
+================ EXERCICE 2 : GESTION DE PROJETS ================
+Projet : 1   Nom : Gestion de stock   Date d�but : 14 Janvier 2013
+Num  Nom              Date D�but R�elle  Date Fin R�elle   
+1    Analyse          10/02/2013         20/02/2013        
+2    Conception       10/03/2013         15/03/2013        
+3    D�veloppement    10/04/2013         25/04/2013        
+T�ches avec prix > 1000 DH (NamedQuery) : [Analyse, Conception]
+
+================ EXERCICE 3 : �TAT CIVIL ================
+Nom : SAFI SAID
+Mariages En Cours :
+1. Femme : RAMI SALIMA   Date D�but : 03/09/1990   Nbr Enfants : 4
+2. Femme : ALI AMAL   Date D�but : 03/09/1995   Nbr Enfants : 2
+3. Femme : ALAOUI WAFA   Date D�but : 04/11/2000   Nbr Enfants : 3
+Mariages �chou�s :
+1. Femme : ALAMI KARIMA   Date D�but : 03/09/1989   Date Fin : 03/09/1990   Nbr Enfants : 0
+Nombre d'enfants de SALIMA RAMI (1988-2010) [NativeNamedQuery] : 5
+Femmes mari�es >= 2 fois [NamedQuery] : [RAMI SALIMA]
+Hommes mari�s � 4 femmes (1988-2005) [Criteria API] : 1
+
